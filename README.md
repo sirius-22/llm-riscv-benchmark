@@ -15,7 +15,7 @@ You can find the whole documentation in the `/docs` folder.<br>
 
 To faithfully replicate what we did, we highly recommend you to read all the following guides:<br>
 
-1. [How to orginize your project folder](/docs/homefolder.md)
+1. [How to organize your project folder](/docs/homefolder.md)
 2. [Install BLIS](/docs/blis.md)
 3. [Install OpenBLAS](/docs/openblas.md)
 4. [Create Python virtual environment](/docs/virtualenv.md)
