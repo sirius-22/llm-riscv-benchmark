@@ -1,4 +1,4 @@
-# 5. Install PyTorch
+# 4. Install PyTorch
 
 To install PyTorch follow the steps below:
 

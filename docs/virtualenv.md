@@ -1,4 +1,4 @@
-# 4. Create Python virtual environment
+# 3. Create Python virtual environment
 
 This guide explains how to create and activate a Python virtual environment.
 
@@ -11,7 +11,7 @@ python3 --version
 ```
 
 ## Create a virtual environment
-Move to the directory where you want to create the virtual environment (e.g. `virt-env/` and then run:
+Move to the directory where you want to create the virtual environment (e.g. `virt-env/`) and then run:
 ```bash
 python3 -m venv $ENV_NAME
 ```

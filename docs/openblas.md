@@ -1,4 +1,4 @@
-# 3. Install OPENBLAS
+# 2b. Install OPENBLAS
 
 To install OPENBLAS follow the steps below:
 
@@ -28,6 +28,6 @@ make install
 
 ## Reference BLIS
 Now that you have installed OPENBLAS on the installation folder, **remeber** to set the
-`LD_LIBRARY_PATH` in the virtual environment [step 4](./virtualenv.md):
+`LD_LIBRARY_PATH` in the virtual environment [step 3](./virtualenv.md):
 
 `LD_LIBRARY_PATH=$BUILD_DIR/lib:$LD_LIBRARY_PATH`

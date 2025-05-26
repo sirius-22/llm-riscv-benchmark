@@ -32,5 +32,5 @@ As you can easily get from the names given to the folder:
 - **virt-env**: stores Python virtual environments. Each subfolder corresponds to a separate environment. Keeping virtual environments here avoids cluttering the project root and centralizes environment management.
 
 ## Next step
-Now that you have replicated our project folder, let's continue with [2. Install BLIS](./blis.md)
-and/or with [3. Install OpenBLAS](./openblas.md).
+Now that you have replicated our project folder, let's continue with [2a. Install BLIS](./blis.md)
+and/or with [2b. Install OpenBLAS](./openblas.md).

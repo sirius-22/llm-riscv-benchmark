@@ -1,4 +1,4 @@
-# 2. Install BLIS
+# 2a. Install BLIS
 
 To install BLIS follow the steps below:
 
