@@ -19,7 +19,7 @@ print(Fore.GREEN + "Running benchmark... please wait.\n")
 
 # ========== MODEL LOADING ==========
 
-# Let PyTorch use all cores (remove limits now!)
+# Model and tokenizer setup
 model_name = "deepseek-ai/deepseek-coder-1.3b-base"
 
 tokenizer = AutoTokenizer.from_pretrained(model_name, trust_remote_code=True)
@@ -92,7 +92,7 @@ for num_tokens in [25]: #range(25, 101, 25):
                 use_cache=False
             )
 
-        for _ in range(3):
+        for _ in range(3): # repetition
             torch.manual_seed(random.randint(0, 10000))
             start_time = time.time()
             with torch.no_grad():
