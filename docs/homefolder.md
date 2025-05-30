@@ -19,6 +19,16 @@ It is designed to keep source files, compiled outputs and execution scriptsi cle
 │	    ├── blis/	    # Scripts for testing LLMs with PyTorch and BLIS	   
 │	    └── openblas/   # Scripts for testing LLMs with PyTorch and OpenBLAS
 │
+├── report/	    # LLMs testing's results
+│      └── testing/
+│             └── LLMs/
+│                  └── gpt-2/
+│                  │	  ├── blis/	      
+│                  │    └── openblas/
+│                  └── deepseek/
+│                 	    ├── blis/	      
+│                 	    └── openblas/
+│
 └── virt-env/		    # Python virtual environments
     └── <env-name>	    # One subfolder per environment
 ```

@@ -48,7 +48,7 @@ torch.set_num_interop_threads(1)
 torch.set_grad_enabled(False)
 
 # Set report folder
-report_dir = os.path.expanduser("~/testingLLMs/report/openBlas/deepseek")
+report_dir = os.path.expanduser("~report/testing/LLMs/report/deepseek/openblas")
 os.makedirs(report_dir, exist_ok=True)
 
 # CSV filename with timestamp

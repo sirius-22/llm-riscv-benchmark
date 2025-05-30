@@ -30,7 +30,7 @@ print(Fore.CYAN + Style.BRIGHT + "==============================================
 print(Fore.GREEN + "Executing benchmark... please wait.\n")
 
 # report dir TO CHANGE
-report_dir = os.path.expanduser("~/testingLLMs/report/openBlas/gpt2")
+report_dir = os.path.expanduser("~/report/testing/LLMs/report/gpt-2/openblas")
 os.makedirs(report_dir, exist_ok=True)
 
 #  CSV with timestamp
