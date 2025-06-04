@@ -33,6 +33,6 @@ All the results we obtained can be found in the `/results` folder as `.csv` file
 used in csv is the following:
 
 ```csv
-    <n_core>;<n_attempt>;<tokens_generated>;<inference_time>;<input>;<output>
+    <n_core>,<n_attempt>,<tokens_generated>,<inference_time>,<input>,<output>
 ```
 Some charts to better understand the data we collected can be found in `/results/graphs`
