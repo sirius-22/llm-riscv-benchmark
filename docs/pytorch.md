@@ -17,7 +17,7 @@ cd pytorch
 # ACTIVATE Python virtual environment (optional but recommended)
 source $VIRT_ENV_PATH/bin/activate
 
-#set variables 
+#set flags
 echo 'export USE_OPENMP=1' >> $VIRT_ENV_PATH/bin/activate
 echo 'export USE_LAPACK=1' >> $VIRT_ENV_PATH/bin/activate
 echo 'export USE_KINETO=ON' >> $VIRT_ENV_PATH/bin/activate
