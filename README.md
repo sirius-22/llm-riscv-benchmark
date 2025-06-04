@@ -15,11 +15,11 @@ You can find the whole documentation in the `/docs` folder.<br>
 
 To faithfully replicate what we did, we highly recommend you to read all the following guides:<br>
 
-1\. [How to organize your project folder](/docs/homefolder.md)
-2a. [Install BLIS](/docs/blis.md)
-2b. [Install OpenBLAS](/docs/openblas.md)
-3\. [Create Python virtual environment](/docs/virtualenv.md)
-4\. [Install PyTorch](/docs/pytorch.md)
+1\. [How to organize your project folder](/docs/homefolder.md)<br>
+2a. [Install BLIS](/docs/blis.md)<br>
+2b. [Install OpenBLAS](/docs/openblas.md)<br>
+3\. [Create Python virtual environment](/docs/virtualenv.md)<br>
+4\. [Install PyTorch](/docs/pytorch.md)<br>
 
 ### Testing
 
@@ -29,10 +29,10 @@ Now that you have rightly configured the project run the scripts we published in
 
 ## Our results
 
-All the results we obtained can be found in the `/results` folder as `.csv` files. The format we
+All the results we obtained can be found in the `/results` folder as `.csv` or `.xlsx` files. The format we
 used in csv is the following:
 
 ```csv
-    <n_core>;<n_attempt>;<tokens_generated>;<inference_time>;<input>;<output>
+    <n_core>,<n_attempt>,<tokens_generated>,<inference_time>,<input>,<output>
 ```
 Some charts to better understand the data we collected can be found in `/results/graphs`
