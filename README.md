@@ -15,11 +15,11 @@ You can find the whole documentation in the `/docs` folder.<br>
 
 To faithfully replicate what we did, we highly recommend you to read all the following guides:<br>
 
-1\. [How to organize your project folder](/docs/homefolder.md)
-2a. [Install BLIS](/docs/blis.md)
-2b. [Install OpenBLAS](/docs/openblas.md)
-3\. [Create Python virtual environment](/docs/virtualenv.md)
-4\. [Install PyTorch](/docs/pytorch.md)
+1\. [How to organize your project folder](/docs/homefolder.md)<br>
+2a. [Install BLIS](/docs/blis.md)<br>
+2b. [Install OpenBLAS](/docs/openblas.md)<br>
+3\. [Create Python virtual environment](/docs/virtualenv.md)<br>
+4\. [Install PyTorch](/docs/pytorch.md)<br>
 
 ### Testing
 
