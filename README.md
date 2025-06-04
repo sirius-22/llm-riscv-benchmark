@@ -29,7 +29,7 @@ Now that you have rightly configured the project run the scripts we published in
 
 ## Our results
 
-All the results we obtained can be found in the `/results` folder as `.csv` files. The format we
+All the results we obtained can be found in the `/results` folder as `.csv` or `.xlsx` files. The format we
 used in csv is the following:
 
 ```csv
