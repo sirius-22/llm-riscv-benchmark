@@ -41,6 +41,10 @@ echo 'export C_INCLUDE_PATH=$OPENBLAS_HOME/include:$C_INCLUDE_PATH' >> $VIRT_ENV
 echo 'export CPLUS_INCLUDE_PATH=$OPENBLAS_ROOT/include:$CPLUS_INCLUDE_PATH' >> $VIRT_ENV_PATH/bin/activate
 #########################################
 
+#enabling variables
+deactivate
+source $VIRT_ENV_PATH/bin/activate
+
 pip install --upgrade pip
 
 # Install requested packages
