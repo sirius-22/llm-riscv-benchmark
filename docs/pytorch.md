@@ -53,7 +53,7 @@ pip install pyyaml
 pip install typing_extensions
 pip install cmake ninja numpy lintrunner
 
-#Open requirements.txt and comment out any entries corresponding to tools that are already installed
+#Open requirements.txt and comment out any entries corresponding to dependencies that are already installed
 pip install -r requirements.txt
 
 # Build PyTorch
