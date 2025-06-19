@@ -6,9 +6,6 @@ To install PyTorch follow the steps below:
 # Navigate to the directory where you want to clone the repository
 cd $SOURCE_PATH
 
-# Required to build PyTorch
-module load gcc-14.2.0
-module load xuantie-gcc
 
 # Clone the repository and switch to the correct branch
 git clone --recursive https://github.com/pytorch/pytorch
@@ -44,6 +41,10 @@ echo 'export CPLUS_INCLUDE_PATH=$OPENBLAS_ROOT/include:$CPLUS_INCLUDE_PATH' >> $
 #enabling variables
 deactivate
 source $VIRT_ENV_PATH/bin/activate
+
+# Required to build PyTorch
+module load gcc-14.2.0
+module load xuantie-gcc
 
 pip install --upgrade pip
 
