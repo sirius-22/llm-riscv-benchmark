@@ -58,15 +58,13 @@ pip install -r requirements.txt
 
 # Build PyTorch
 python setup.py clean
-make clean
-python setup.py build --cmake
 
 # Install PyTorch
 CMAKE_PREFIX_PATH="$VIRTUAL_ENV:${CMAKE_PREFIX_PATH}" MAX_JOBS=$(nproc) python setup.py install --prefix=$BUILD_DIR
 
 # Use instelled PyTorch in virtual environment
 echo "$BUILD_DIR/lib64/python3.11/site-packages" >
-$VIRT_ENV_PATH/lib/python3.11/site-packages/pytorch_link.pth
+$VIRTUAL_ENV/lib/python3.11/site-packages/pytorch_link.pth
 
 ```
 
@@ -74,7 +72,8 @@ $VIRT_ENV_PATH/lib/python3.11/site-packages/pytorch_link.pth
 - `SOURCE_PATH`: path to the directory where the repository will be cloned (e.g.
   `src`)
 - `BUILD_DIR`: path where the build output will be installed (e.g. `build/git/pytorch`)
-- `VIRT_ENV_PATH`: path to Python virtual environment (e.g. `virt-env/pytorch`)
+- `VIRTUAL_ENV`: the path to the Python virtual environment (e.g., `virt-env/pytorch`). _STANDARD_: no setup is required.
+ 
 
 
 ## Test installation
