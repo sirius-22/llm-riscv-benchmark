@@ -1,3 +1,4 @@
+<n_core>,<n_attempt>,<tokens_generated>,<inference_time>,<input>,<output>
 1,25,97.76842212677002,"The quick brown fox ran up to the door and opened it.\n\nHey you\'re here aren\'t you?\""\n\n\""Yeah"
 1,50,194.3560290336609,"The quick brown fox ran up to the door and opened it.\n\nHey you\'re here aren\'t you?\""\n\n\""Yeah I\'m here.\""\n\n\""I\'m here to help you out.\""\n\n\""I\'m here to help you"
 1,75,291.7832717895508,"The quick brown fox ran up to the door and opened it.\n\nHey you\'re here aren\'t you?\""\n\n\""Yeah I\'m here.\""\n\n\""I\'m here to help you out.\""\n\n\""I\'m here to help you out.\""\n\n\""I\'m here to help you out.\""\n\n\""I\'m here to help you out.\""\n"
