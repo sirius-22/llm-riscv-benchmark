@@ -7,10 +7,10 @@ This repository contains performance benchmark results for GPT-2 inference using
 The folder includes two CSV files:
 
 - **`results.csv`**  
-  Contains inference times for generating multiples of 25 tokens using the prompt `The quick brown fox ran`. Tests were conducted using 1, 4, 8, 16, 24, 32, and 64 cores.
+  Contains inference times for generating multiples of 25 tokens using the prompt `The quick brown fox ran`. Tests were conducted using 1, 8, 16, 24, 32, and 64 cores.
 
 - **`longToken.csv`**  
-  Contains inference times for generating 25 tokens, but using a longer input prompt. Tests were conducted with the same core configurations (1, 4, 8, 16, 24, 32, and 64) to evaluate how input length affects performance.
+  Contains inference times for generating 25 tokens, but using a longer input prompt. Tests were conducted with the same core configurations (1, 8, 16, 24, 32, and 64) to evaluate how input length affects performance.
 
 ## Summary of Findings
 
